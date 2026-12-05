@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Standard Deviation Calculator</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="index.html" style="color:inherit">StdDev Calc</a></div>
+    <nav class="site-nav">
+      <a href="guides/index.html">Guides</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content-block" style="max-width:700px">
+      <h1>Contact Us</h1>
+      <p>Found a bug, have a feature request, or spotted an error in the calculations? Let us know below.</p>
+
+      <!--
+        This form has no backend yet. Before publishing, wire it to a form
+        service (e.g. Formspree, Netlify Forms) or your own endpoint, or
+        replace it with a mailto: link to a real inbox.
+      -->
+      <form class="contact-form" action="#" method="post">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Your email" required />
+        <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="faq.html">FAQ</a>
+      <a href="guides/index.html">Guides</a>
+      <a href="contact.html">Contact</a>
+      <a href="legal/privacy.html">Privacy Policy</a>
+      <a href="legal/terms.html">Terms</a>
+    </div>
+    <p>&copy; <span id="year"></span> StdDev Calc. Free statistics tool for students, teachers, and professionals.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

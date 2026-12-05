@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Population vs. Sample Standard Deviation: What's the Difference?</title>
+  <meta name="description" content="Learn when to use the population standard deviation formula versus the sample standard deviation formula, with examples." />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="../index.html" style="color:inherit">StdDev Calc</a></div>
+    <nav class="site-nav">
+      <a href="index.html">Guides</a>
+      <a href="../faq.html">FAQ</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="content-block" style="max-width:700px">
+      <h1>Population vs. Sample Standard Deviation: What's the Difference?</h1>
+
+      <p>This is the single most common point of confusion when calculating standard deviation — and picking the wrong one will give you a slightly wrong answer, which is why most calculators (including ours) let you choose.</p>
+
+      <h2>Population standard deviation</h2>
+      <p>Use this when your data represents <strong>every member</strong> of the group you care about. For example, if you have the test scores of every student in a class, and you only care about that exact class, that's a population.</p>
+      <p>Formula: divide the sum of squared deviations by <code>n</code> (the total count).</p>
+
+      <h2>Sample standard deviation</h2>
+      <p>Use this when your data is a <strong>subset</strong> drawn from a larger group, and you're trying to estimate something about that larger group. For example, surveying 200 customers out of 50,000 to estimate satisfaction across your whole customer base is a sample.</p>
+      <p>Formula: divide the sum of squared deviations by <code>n - 1</code> instead of <code>n</code>. This is called "Bessel's correction," and it exists because a sample's spread tends to slightly underestimate the true population spread — dividing by a smaller number corrects for that bias.</p>
+
+      <h2>A quick rule of thumb</h2>
+      <ul>
+        <li>Got data on literally everyone/everything in the group you care about? → <strong>Population</strong>.</li>
+        <li>Got data on a subset, and trying to generalize to a bigger group? → <strong>Sample</strong>.</li>
+        <li>Not sure, or working with a scientific/survey dataset? → <strong>Sample</strong> is the more common default, and the safer assumption.</li>
+      </ul>
+
+      <p>Head back to the <a href="../index.html">standard deviation calculator</a> and toggle between the two modes to see how the result changes for your own data.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="../faq.html">FAQ</a>
+      <a href="index.html">Guides</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../legal/privacy.html">Privacy Policy</a>
+      <a href="../legal/terms.html">Terms</a>
+    </div>
+    <p>&copy; <span id="year"></span> StdDev Calc.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

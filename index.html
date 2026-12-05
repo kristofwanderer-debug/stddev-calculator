@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Standard Deviation Calculator — Free, Instant, With Steps</title>
+  <meta name="description" content="Calculate standard deviation, variance, and mean instantly. Supports both population and sample standard deviation, with a full step-by-step breakdown." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">StdDev Calc</div>
+    <nav class="site-nav">
+      <a href="guides/index.html">Guides</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Standard Deviation Calculator</h1>
+      <p>Enter your numbers below to get the mean, variance, and standard deviation instantly — with full working shown.</p>
+    </div>
+
+    <div class="tool-card">
+      <label for="numbers-input">Enter numbers (comma, space, or new line separated)</label>
+      <textarea id="numbers-input" placeholder="e.g. 4, 8, 6, 5, 3, 7"></textarea>
+
+      <div class="mode-toggle">
+        <button id="mode-sample" type="button">Sample Std Dev</button>
+        <button id="mode-population" type="button">Population Std Dev</button>
+      </div>
+
+      <button id="calculate-btn" type="button">Calculate</button>
+      <div class="error-msg" id="error-msg"></div>
+
+      <div class="results" id="results">
+        <div class="stat-grid">
+          <div class="stat-box">
+            <div class="value" id="stat-stddev">-</div>
+            <div class="label">Standard Deviation</div>
+          </div>
+          <div class="stat-box">
+            <div class="value" id="stat-variance">-</div>
+            <div class="label">Variance</div>
+          </div>
+          <div class="stat-box">
+            <div class="value" id="stat-mean">-</div>
+            <div class="label">Mean</div>
+          </div>
+          <div class="stat-box">
+            <div class="value" id="stat-count">-</div>
+            <div class="label">Count (n)</div>
+          </div>
+        </div>
+
+        <details class="steps">
+          <summary>Show step-by-step working</summary>
+          <table class="step-table">
+            <thead>
+              <tr><th>Value</th><th>Deviation from mean</th><th>Squared deviation</th></tr>
+            </thead>
+            <tbody id="step-body"></tbody>
+          </table>
+        </details>
+      </div>
+    </div>
+
+    <div class="recent-box">
+      <h2>Your recent calculations</h2>
+      <ul id="recent-list"></ul>
+    </div>
+
+    <!-- Google AdSense placeholder: paste <script> tag and <ins> ad unit here once approved -->
+    <div class="ad-slot">Ad space (AdSense unit goes here)</div>
+
+    <section class="content-block">
+      <h2>What is standard deviation?</h2>
+      <p>Standard deviation measures how spread out a set of numbers is from the average (mean). A small standard deviation means the values are clustered close to the mean; a large one means they're spread out widely. It's used everywhere from grading curves and finance to quality control and scientific research.</p>
+      <p>Not sure whether to use population or sample standard deviation? Read our <a href="guides/population-vs-sample.html">population vs. sample guide</a>, or see the full explanation in <a href="guides/what-is-standard-deviation.html">what is standard deviation</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="faq.html">FAQ</a>
+      <a href="guides/index.html">Guides</a>
+      <a href="contact.html">Contact</a>
+      <a href="legal/privacy.html">Privacy Policy</a>
+      <a href="legal/terms.html">Terms</a>
+    </div>
+    <p>&copy; <span id="year"></span> StdDev Calc. Free statistics tool for students, teachers, and professionals.</p>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

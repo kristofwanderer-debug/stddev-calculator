@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Is Standard Deviation? A Plain-English Guide</title>
+  <meta name="description" content="A clear, jargon-free explanation of what standard deviation measures, how it's calculated, and why it matters." />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="../index.html" style="color:inherit">StdDev Calc</a></div>
+    <nav class="site-nav">
+      <a href="index.html">Guides</a>
+      <a href="../faq.html">FAQ</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="content-block" style="max-width:700px">
+      <h1>What Is Standard Deviation? A Plain-English Guide</h1>
+
+      <p>Standard deviation tells you how spread out a set of numbers is from their average. If you've ever looked at test scores, stock returns, or manufacturing measurements and wondered "how consistent is this data, really?" — standard deviation is the number that answers that.</p>
+
+      <h2>A simple example</h2>
+      <p>Imagine two classes both average 75% on a test:</p>
+      <ul>
+        <li>Class A's scores: 74, 75, 76, 75, 75 — everyone scored close to the average.</li>
+        <li>Class B's scores: 40, 95, 60, 100, 80 — the average is the same, but scores are all over the place.</li>
+      </ul>
+      <p>Both classes have the same mean, but Class B has a much higher standard deviation. The mean alone hides this — standard deviation reveals it.</p>
+
+      <h2>How it's calculated</h2>
+      <ol>
+        <li>Find the mean (average) of your numbers.</li>
+        <li>Subtract the mean from each number to get its deviation.</li>
+        <li>Square each deviation (this removes negative signs and emphasizes larger gaps).</li>
+        <li>Average the squared deviations — this is the variance.</li>
+        <li>Take the square root of the variance — this is the standard deviation.</li>
+      </ol>
+      <p>Try it yourself with our <a href="../index.html">standard deviation calculator</a>, which shows every one of these steps.</p>
+
+      <h2>Why square the deviations?</h2>
+      <p>If you just averaged the raw deviations, positive and negative differences would cancel out to zero every time. Squaring makes every deviation positive, so the spread doesn't vanish — and it also weights larger deviations more heavily, which fits how people intuitively think about outliers.</p>
+
+      <h2>Where standard deviation shows up in real life</h2>
+      <ul>
+        <li><strong>Finance:</strong> measuring how volatile a stock or portfolio is.</li>
+        <li><strong>Manufacturing:</strong> quality control — are parts consistently the right size?</li>
+        <li><strong>Grading:</strong> understanding whether a class's scores were tightly clustered or widely spread.</li>
+        <li><strong>Science:</strong> reporting the reliability of experimental measurements.</li>
+      </ul>
+
+      <p>Next, read our guide on <a href="population-vs-sample.html">population vs. sample standard deviation</a> to make sure you're using the right formula for your data.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="../faq.html">FAQ</a>
+      <a href="index.html">Guides</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../legal/privacy.html">Privacy Policy</a>
+      <a href="../legal/terms.html">Terms</a>
+    </div>
+    <p>&copy; <span id="year"></span> StdDev Calc.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — Standard Deviation Calculator</title>
+  <meta name="description" content="Frequently asked questions about calculating standard deviation, variance, and the difference between population and sample formulas." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="index.html" style="color:inherit">StdDev Calc</a></div>
+    <nav class="site-nav">
+      <a href="guides/index.html">Guides</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content-block" style="max-width:700px">
+      <h1>Frequently Asked Questions</h1>
+
+      <div class="faq-item">
+        <h3>What's the difference between population and sample standard deviation?</h3>
+        <p>Population standard deviation divides by <code>n</code> (the total count) and is used when your data covers an entire group. Sample standard deviation divides by <code>n - 1</code> and is used when your data is a subset drawn from a larger group — it corrects for the fact that a sample tends to underestimate the true spread.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I paste numbers from a spreadsheet?</h3>
+        <p>Yes. The calculator accepts numbers separated by commas, spaces, or line breaks, so pasting a column directly from a spreadsheet works without any reformatting.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How many numbers do I need?</h3>
+        <p>Population standard deviation works with a single value (it will just return 0). Sample standard deviation requires at least two values, since it divides by <code>n - 1</code>.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does this calculator save my data?</h3>
+        <p>No data is sent to a server. Your last few calculations are stored only in your own browser (via localStorage) so you can see your recent history, and nobody else can access it.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Why does my answer differ slightly from my textbook?</h3>
+        <p>Double check whether your textbook is using the population or sample formula — this is the most common source of mismatch. Rounding at intermediate steps can also cause small differences.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="faq.html">FAQ</a>
+      <a href="guides/index.html">Guides</a>
+      <a href="contact.html">Contact</a>
+      <a href="legal/privacy.html">Privacy Policy</a>
+      <a href="legal/terms.html">Terms</a>
+    </div>
+    <p>&copy; <span id="year"></span> StdDev Calc. Free statistics tool for students, teachers, and professionals.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
